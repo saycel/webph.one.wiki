@@ -18,36 +18,43 @@
 
 **Video, screenshots:**
 <https://www.youtube.com/watch?v=ZA5ZDcRDcB0>
+
 <https://www.youtube.com/watch?v=H5hk06VRvFk>
 
 **Context**
+
 **Device:** _happens both from Hauwai and Samsung J2_
+
 **OS and version:** _Android 6.0.1 and Android 5.1.1_
+
 **Browser and version:** _Chrome 61.0.3163.98 (Phone)_
+
 **App version:** [get the code by dialing 000000] _SayCel develop - HEAD - 4e7f23e_
-**Other relevant info:** …This Has been Occurring Since Release_
+
+**Other relevant info:** _This Has been Occurring Since Release_
 
 ## Structure template without content (for copy)
-Title:
-Description:
-Expected result: 
-Obtained result: 
-Steps to reproduce: 
-Suggested priority: 
-Video, screenshots
-Context
-Device: 
-OS and version: 
-Browser and version: 
-App version: 
-Other relevant info: ...
+
+- Title:
+- Description:
+- Expected result: 
+- Obtained result: 
+- Steps to reproduce: 
+- Suggested priority: 
+- Video, screenshots
+- Device: 
+- OS and version: 
+- Browser and version: 
+- App version: 
+- Other relevant info: ...
 
 ## Tips for reporting
 
 - Try to **reproduce** the bug
 - **Explore related scenarios:** once noticed that trying to call the Pearl Cel office from the directory was calling instead to other number (a long and unknown number). Later tried and saw that this behaviour was happening with all the numbers on the directory. Later on realized that this happened with any 5 digits number.
+
 **Priorization criteria:** priority expresses how relevant for the project is to fix some bug. Reasons may vary from one project to another, from one moment to another.
 
-- low: aesthetic
-- medium: looks bad, not critical feature, there is a workaround
-- high: main feature can’t be used
+    - low: aesthetic
+    - medium: looks bad, not critical feature, there is a workaround
+    - high: main feature can’t be used
