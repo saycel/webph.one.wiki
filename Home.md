@@ -4,7 +4,7 @@ This is a test to start using this page to share information among, and this is 
 
 - [URL's of App versions](https://github.com/saycel/webph.one/wiki/URL's-of-App-versions)
 - [Technical documentation](https://github.com/saycel/webph.one/wiki/Techinical-documentation)
-- Debug instructions
+- [Debug and troubleshooting instructions](https://github.com/saycel/webph.one/wiki/Debug-and-troubleshooting-instructions)
 - Bug reporting template
 - Architecture diagram
 - Project planning
