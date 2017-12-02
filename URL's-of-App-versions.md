@@ -1,3 +1,0 @@
-- SayCel app: <https://pearlcel.webph.one>
-- Rhizomática app: <https://webphone.rhizomatica.org>
-- Development version for chat: <https://webph-sms.surge.sh/>
