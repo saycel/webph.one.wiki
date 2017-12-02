@@ -1,3 +1,4 @@
+- Kamailio config used on both pearlcel.webph.one and saycel.webph.one: <https://github.com/saycel/kamailio-config>
 - SayCel app: <https://pearlcel.webph.one>
 - Rhizomática app: <https://webphone.rhizomatica.org>
 - Development version for chat: <https://webph-sms.surge.sh/>
