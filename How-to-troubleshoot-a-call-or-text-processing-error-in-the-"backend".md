@@ -6,29 +6,29 @@ by Kamailio on the server. To figure out what is going wrong, we collect a debug
 in this way:
 
 1) ssh to server, edit /etc/kamailio/kamailio.cfg, find 
-# define WITH_DEBUG
-at teh top of the file and change into
-#!define WITH_DEBUG
+\# define WITH_DEBUG
+at the top of the file and change into
+\#!define WITH_DEBUG
 
 and restart kamailio with 
-# systemctl restart kamailio
+\# systemctl restart kamailio
 
 2) collect a log from kamailio, e.g.
-# tail -f /var/log/daemon.log |tee kamailio_log_`date +"%F-%H_%M_%S"`.txt
+\# tail -f /var/log/daemon.log |tee kamailio_log_`date +"%F-%H_%M_%S"`.txt
 
 or 
-# tail -f /var/log/daemon.log > kamailio_log_`date +"%F-%H_%M_%S"`.txt
+\# tail -f /var/log/daemon.log > kamailio_log_`date +"%F-%H_%M_%S"`.txt
 
 
 3) in parallel collect traffic
 3a) e.g. all traffic (except ssh) 
- #  tcpdump -i any not port ssh -s 0 -w traffic_log_`date +"%F-%H_%M_%S"`.pcap
+\#  tcpdump -i any not port ssh -s 0 -w traffic_log_`date +"%F-%H_%M_%S"`.pcap
 
 3b) e.g. only SIP signaling
- #  tcpdump -i any port 5060 -s 0 -w traffic_log_`date +"%F-%H_%M_%S"`.pcap
+\#  tcpdump -i any port 5060 -s 0 -w traffic_log_`date +"%F-%H_%M_%S"`.pcap
 
 3c) e.g. only to/from one host (IP)
- #  tcpdump -i any host a.b.c.d -s 0 -w traffic_log_`date +"%F-%H_%M_%S"`.pcap
+\#  tcpdump -i any host a.b.c.d -s 0 -w traffic_log_`date +"%F-%H_%M_%S"`.pcap
 
 
 4) in parallel get rtpengine trace if there is any trouble with the audio:
@@ -37,7 +37,7 @@ edit /etc/rtpengine/rtpengine.conf and set
 log-level = 7
 
 and restart rtpengine (breaks all running calls!)
-# systemctl restart ngcp-rtpengine-daemon.service
+\# systemctl restart ngcp-rtpengine-daemon.service
 
 Rtpengine also logs to daemon.log.
 
