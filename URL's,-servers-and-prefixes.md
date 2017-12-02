@@ -2,12 +2,14 @@
 - Rhizomática app: <https://webphone.rhizomatica.org>
 - Development version for chat: <https://webph-sms.surge.sh/>
 
-production (<rhizortc.specialstories.org>)
+Production
 ----------------------------------
-SayCel      999100
-Rhizomatica 505051
+- rhizortc.specialstories.org
+- **SayCel:** 999100
+- **Rhizomatica:** 505051
 
-Test (<saycel.webph.one>)
+Test
 -----------------------
-SayCel      999800
-Rhizomatica 505052
+- saycel.webph.one
+- **SayCel:** 999800
+- **Rhizomatica:** 505052
